@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contato | Jean Franca</title>
+    <meta
+      name="description"
+      content="Página de contato com formulário validado em JavaScript."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Source+Sans+3:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="page-shell">
+      <header class="site-header" id="topo">
+        <nav class="navbar" aria-label="Navegacao principal">
+          <a class="brand" href="./sobre.html">
+            <span class="brand-mark">JF</span>
+            <span class="brand-text">Jean Franca</span>
+          </a>
+
+          <button
+            class="menu-toggle"
+            type="button"
+            aria-expanded="false"
+            aria-controls="primary-menu"
+            aria-label="Abrir menu"
+          >
+            <span></span>
+            <span></span>
+            <span></span>
+          </button>
+
+          <div class="nav-panel" id="primary-menu">
+            <a class="nav-link" href="./sobre.html">Sobre mim</a>
+            <a class="nav-link" href="./formacao.html">Formação</a>
+            <a class="nav-link" href="./portfolio.html">Portfólio</a>
+            <a class="nav-link active" href="./contato.html">Contato</a>
+            <button class="theme-toggle" type="button" aria-label="Alternar tema">
+              <span class="theme-toggle-text">Tema escuro</span>
+            </button>
+          </div>
+        </nav>
+      </header>
+
+      <main class="page-main">
+        <section class="section">
+          <div class="section-heading page-heading">
+            <p class="eyebrow">Contato</p>
+            <h1>Vamos conversar sobre ideias, estudos e oportunidades.</h1>
+          </div>
+
+          <div class="contact-layout">
+            <div class="contact-copy">
+              <p>
+                Tenho interesse em oportunidades na área de desenvolvimento, colaboração em
+                projetos e troca de experiências sobre tecnologia, carreira e aprendizado contínuo.
+              </p>
+            </div>
+
+            <form class="contact-form" id="contact-form" novalidate>
+              <label for="nome">Nome</label>
+              <input id="nome" name="nome" type="text" placeholder="Digite seu nome" />
+
+              <label for="email">E-mail</label>
+              <input id="email" name="email" type="email" placeholder="nome@dominio.com" />
+
+              <label for="mensagem">Mensagem</label>
+              <textarea
+                id="mensagem"
+                name="mensagem"
+                rows="5"
+                placeholder="Escreva sua mensagem"
+              ></textarea>
+
+              <button class="button button-primary" type="submit">Enviar mensagem</button>
+              <p class="form-feedback" id="form-feedback" role="status" aria-live="polite"></p>
+            </form>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <script src="./script.js"></script>
+  </body>
+</html>

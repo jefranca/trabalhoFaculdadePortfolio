@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Portfólio | Jean Franca</title>
+    <meta
+      name="description"
+      content="Portfólio com projetos e experiências práticas de Jean Franca."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Source+Sans+3:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="page-shell">
+      <header class="site-header" id="topo">
+        <nav class="navbar" aria-label="Navegacao principal">
+          <a class="brand" href="./sobre.html">
+            <span class="brand-mark">JF</span>
+            <span class="brand-text">Jean Franca</span>
+          </a>
+
+          <button
+            class="menu-toggle"
+            type="button"
+            aria-expanded="false"
+            aria-controls="primary-menu"
+            aria-label="Abrir menu"
+          >
+            <span></span>
+            <span></span>
+            <span></span>
+          </button>
+
+          <div class="nav-panel" id="primary-menu">
+            <a class="nav-link" href="./sobre.html">Sobre mim</a>
+            <a class="nav-link" href="./formacao.html">Formação</a>
+            <a class="nav-link active" href="./portfolio.html">Portfólio</a>
+            <a class="nav-link" href="./contato.html">Contato</a>
+            <button class="theme-toggle" type="button" aria-label="Alternar tema">
+              <span class="theme-toggle-text">Tema escuro</span>
+            </button>
+          </div>
+        </nav>
+      </header>
+
+      <main class="page-main">
+        <section class="section">
+          <div class="section-heading page-heading">
+            <p class="eyebrow">Portfólio</p>
+            <h1>Projetos que representam minha evolução prática.</h1>
+            <p class="page-intro">
+              Aqui estão alguns exemplos de trabalhos e exercícios que demonstram meu interesse em
+              desenvolvimento web, construção de interfaces e resolução de problemas.
+            </p>
+          </div>
+
+          <div class="project-list">
+            <article class="project-card">
+              <div>
+                <p class="project-tag">Projeto principal</p>
+                <h3>MiniShop</h3>
+                <p>
+                  E-commerce desenvolvido como projeto prático, com foco em experiência do usuário,
+                  organização de catálogo, navegação entre produtos e estruturação completa da
+                  aplicação web.
+                </p>
+              </div>
+              <div class="project-links">
+                <a
+                  href="https://github.com/jefranca/MiniShop"
+                  target="_blank"
+                  rel="noreferrer"
+                >
+                  Ver GitHub
+                </a>
+                <a href="https://mini-shop-client.vercel.app" target="_blank" rel="noreferrer">
+                  Ver Vercel
+                </a>
+              </div>
+            </article>
+
+            <article class="project-card">
+              <div>
+                <p class="project-tag">Projeto atual</p>
+                <h3>Portfólio pessoal</h3>
+                <p>
+                  Site desenvolvido para apresentar minha trajetória, formação, projetos e contato,
+                  seguindo os requisitos da atividade com HTML, CSS, JavaScript, navegação entre
+                  páginas e formulário com validação.
+                </p>
+              </div>
+              <div class="project-links">
+                <a href="#" target="_blank" rel="noreferrer">GitHub em breve</a>
+              </div>
+            </article>
+
+            <article class="project-card">
+              <div>
+                <p class="project-tag">Projeto em grupo</p>
+                <h3>Rede social desenvolvida em bootcamp</h3>
+                <p>
+                  Aplicação desenvolvida em equipe durante o bootcamp da Driven Education, com foco
+                  em dinâmica de colaboração, organização de tarefas e construção de uma experiência
+                  de rede social com interface web.
+                </p>
+              </div>
+              <div class="project-links">
+                <a href="https://github.com/jefranca/Linkr" target="_blank" rel="noreferrer">
+                  Ver GitHub
+                </a>
+              </div>
+            </article>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <script src="./script.js"></script>
+  </body>
+</html>

@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sobre mim | Jean Franca</title>
+    <meta
+      name="description"
+      content="Portfolio pessoal de Jean Franca com apresentacao profissional, formacao, projetos e contato."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Source+Sans+3:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="page-shell">
+      <header class="site-header" id="topo">
+        <nav class="navbar" aria-label="Navegacao principal">
+          <a class="brand" href="./sobre.html">
+            <span class="brand-mark">JF</span>
+            <span class="brand-text">Jean Franca</span>
+          </a>
+
+          <button
+            class="menu-toggle"
+            type="button"
+            aria-expanded="false"
+            aria-controls="primary-menu"
+            aria-label="Abrir menu"
+          >
+            <span></span>
+            <span></span>
+            <span></span>
+          </button>
+
+          <div class="nav-panel" id="primary-menu">
+            <a class="nav-link active" href="./sobre.html">Sobre mim</a>
+            <a class="nav-link" href="./formacao.html">Formação</a>
+            <a class="nav-link" href="./portfolio.html">Portfólio</a>
+            <a class="nav-link" href="./contato.html">Contato</a>
+            <button class="theme-toggle" type="button" aria-label="Alternar tema">
+              <span class="theme-toggle-text">Tema escuro</span>
+            </button>
+          </div>
+        </nav>
+      </header>
+
+      <main class="page-main">
+        <section class="hero section">
+          <div class="hero-copy">
+            <p class="eyebrow">Sobre mim</p>
+            <h1>Desenvolvedor Full Stack focado em criar aplicações web úteis, claras e bem estruturadas.</h1>
+            <p class="hero-text">
+              Sou Jean Franca e tenho experiência com JavaScript, React, Node.js e TypeScript.
+              Já atuei como desenvolvedor, participando da construção e manutenção de aplicações
+              reais com foco em qualidade, organização e evolução contínua.
+            </p>
+            <p class="hero-text">
+              Também tenho experiência com APIs, banco de dados PostgreSQL, Git e GitHub, além de
+              familiaridade com testes e metodologias ágeis. Hoje sigo aprofundando meus estudos
+              para ampliar meu repertório técnico e contribuir cada vez mais em equipes de
+              tecnologia.
+            </p>
+            <div class="hero-actions">
+              <a class="button button-primary" href="./portfolio.html">Ver projetos</a>
+              <a class="button button-secondary" href="./contato.html">Entrar em contato</a>
+            </div>
+          </div>
+
+          <aside class="hero-card">
+            <p class="card-label">Resumo rápido</p>
+            <ul>
+              <li>Foco atual: desenvolvimento front-end com HTML, CSS, JavaScript e boas práticas</li>
+              <li>Idiomas: português nativo e inglês com foco em leitura técnica</li>
+              <li>Interesses: música, tecnologia, leitura e experiência do usuário</li>
+            </ul>
+          </aside>
+        </section>
+      </main>
+    </div>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
